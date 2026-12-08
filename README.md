@@ -68,4 +68,4 @@ This repository is an experimental evidence archive, not an automated test suite
 - [PGP/MIME — RFC 3156](https://www.rfc-editor.org/rfc/rfc3156)
 - [S/MIME 4.0 — RFC 8551](https://www.rfc-editor.org/rfc/rfc8551)
 
-Academic project, not a peer-reviewed publication. No software license is specified.
+
