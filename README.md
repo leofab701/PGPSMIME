@@ -42,7 +42,7 @@ The academic report describes successful recipient-side decryption and signature
 | [Scenerio2_PGP_signed_encrypted.rtf](Scenerio2_PGP_signed_encrypted.rtf) | GnuPG signing/encryption and SMTP submission exhibit |
 | [Scenerio3_S:MIME_signed_encrypted.rtf](Scenerio3_S%3AMIME_signed_encrypted.rtf) | OpenSSL sign-then-encrypt and SMTP submission exhibit |
 
-The OpenPGP exhibit uses inline armor rather than demonstrating a complete RFC 3156 PGP/MIME message; the S/MIME exhibit uses a PEM envelope rather than establishing full mail-client interoperability.
+
 
 ## Security properties and trust assumptions
 
@@ -58,18 +58,6 @@ For the signed-and-encrypted messages, Bob's private signing key signs the conte
 ## Reproducibility and responsible use
 
 This repository is an experimental evidence archive, not an automated test suite. To repeat the study, build an isolated mail environment, create fresh lab identities and certificates, establish certificate and public-key trust, and compare the three scenarios using the same transport configuration and benign message content. Independently verify recipient-side decryption and signatures, and preserve sanitized logs.
-
-**Authentication credentials in the current transcripts are redacted.** Rotate any still-valid credentials exposed in earlier versions, and use fresh lab-only secrets. Do not disable certificate verification or bypass public-key trust checks outside a controlled test.
-
-## Limitations and implications
-
-- No measured phishing or spam reduction, user study, or statistical comparison is established by these exhibits.
-- SMTP queue acceptance does not establish inbox delivery, correct rendering, or successful signature verification.
-- The tested certificate-validation failure and inline/PEM formats limit conclusions about production deployments.
-- Cryptographic protection cannot prevent malicious content from a compromised or legitimately authenticated sender.
-- Future work: verified certificate chains, interoperable MIME formats, controlled tampering tests, repeatable recipient-side verification, and usability evaluation.
-
-The project demonstrates security experiment design, protocol analysis and investigation of trust-boundary failures. These are complementary to trustworthy AI research, but this is a cybersecurity study, not an AI experiment.
 
 ## References
 
