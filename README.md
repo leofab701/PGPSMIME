@@ -1,6 +1,6 @@
 # PGP vs. S/MIME: Can Stronger Email Security Reduce Phishing and Spam?
 
-**Leonardo Fabio Sandoval Lozano — University of Central Florida (UCF), 2025**  
+**Leonardo Fabio Sandoval Lozano — University of Central Florida (UCF), 2025**
 Graduate research project, Foundations of Computer Security and Privacy (CAP 5150).
 
 ## Research question
@@ -42,7 +42,7 @@ The academic report describes successful recipient-side decryption and signature
 | [Scenerio2_PGP_signed_encrypted.rtf](Scenerio2_PGP_signed_encrypted.rtf) | GnuPG signing/encryption and SMTP submission exhibit |
 | [Scenerio3_S:MIME_signed_encrypted.rtf](Scenerio3_S%3AMIME_signed_encrypted.rtf) | OpenSSL sign-then-encrypt and SMTP submission exhibit |
 
-Original filenames are retained for provenance. The OpenPGP exhibit uses inline armor rather than demonstrating a complete RFC 3156 PGP/MIME message; the S/MIME exhibit uses a PEM envelope rather than establishing full mail-client interoperability.
+The OpenPGP exhibit uses inline armor rather than demonstrating a complete RFC 3156 PGP/MIME message; the S/MIME exhibit uses a PEM envelope rather than establishing full mail-client interoperability.
 
 ## Security properties and trust assumptions
 
@@ -59,7 +59,7 @@ For the signed-and-encrypted messages, Bob's private signing key signs the conte
 
 This repository is an experimental evidence archive, not an automated test suite. To repeat the study, build an isolated mail environment, create fresh lab identities and certificates, establish certificate and public-key trust, and compare the three scenarios using the same transport configuration and benign message content. Independently verify recipient-side decryption and signatures, and preserve sanitized logs.
 
-**Historical exhibits contain authentication material. Do not reuse the credentials or publish additional unredacted logs.** Rotate any credentials that remain valid, and use fresh lab-only secrets. Do not disable certificate verification or bypass public-key trust checks outside a controlled test.
+**Authentication credentials in the current transcripts are redacted.** Rotate any still-valid credentials exposed in earlier versions, and use fresh lab-only secrets. Do not disable certificate verification or bypass public-key trust checks outside a controlled test.
 
 ## Limitations and implications
 
