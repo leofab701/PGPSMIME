@@ -28,7 +28,7 @@
   alice.crt\
 \
 % swaks --server mail.local --port 587 --tls \\*******************************swaks start sending the message\
-  --auth PLAIN --auth-user 'bob@local' --auth-password \'91XXXXXXXXX\'92 \\\
+  --auth PLAIN --auth-user REDACTED --auth-password REDACTED92 \\\
   --from bob@local --to alice@local \\\
   --header "Subject: S/MIME signed+encrypted test" \\\
   --data @smime.eml\
@@ -70,7 +70,7 @@
 <~  250-DSN\
 <~  250-SMTPUTF8\
 <~  250 CHUNKING\
- ~> AUTH PLAIN AGJvYkBsb2NhbABTb3l0aWMyMC4=\
+ ~> AUTH PLAIN [REDACTED]\
 <~  235 2.7.0 Authentication successful\
  ~> MAIL FROM:<bob@local>\
 <~  250 2.1.0 Ok\
